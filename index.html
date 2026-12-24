@@ -10,6 +10,6 @@
   <p>This site logs visitors’ IP addresses and visit times for traffic monitoring.</p>
 
   <!-- Put this line on every page you want to track -->
-  <script>fetch('/api/log?page=' + encodeURIComponent(location.pathname), { method: 'POST' });</script>
+  <script>fetch('log?page=' + encodeURIComponent(location.pathname), { method: 'POST' });</script>
 </body>
 </html>
